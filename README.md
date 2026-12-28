@@ -25,7 +25,7 @@ Built at TechForbs Services. The code is private, but the sites are live.
 
 - **[SplitEasy](https://spliteasy-cyan.vercel.app):** shared expense tracker for flatmates and trips. Splits bills equally, by exact amount, percentage or shares, then works out fewer payments to settle the group. Next.js, TypeScript, Supabase, with a separate Android app in Kotlin.
 - **[Toolifyer](https://toolifyer.vercel.app):** 140+ free online tools for PDFs, images, text, SEO and developers. React, Vite, Tailwind CSS, Node.js API routes. [Code](https://github.com/sarjukathrotia/toolifyer-app)
-- **[Portfolio site](https://sarju-kathrotia-oo7q.vercel.app):** my case studies, with an animated 3D particle background. Next.js, TypeScript, Three.js, GSAP. [Code](https://github.com/sarjukathrotia/portfolio-website)
+- **[Portfolio site](https://sarju-kathrotia-portfolio.vercel.app):** my case studies, with project screens that orbit in 3D as you scroll. Next.js, TypeScript, Three.js, GSAP.
 - **[MoneyFlow](https://moneyflow-omega-lilac.vercel.app):** money tracker for web and Android with a home screen widget. Next.js, Kotlin, Supabase. [Code](https://github.com/sarjukathrotia/moneyflow)
 - **[SEO Audit Platform](https://github.com/sarjukathrotia/seo-audit-platform):** crawls a site, scores its technical SEO and suggests fixes. Next.js, TypeScript, Prisma.
 - **[LaVision Review System](https://lavision-review.vercel.app):** review page for a laminates store in English, Gujarati and Hindi, with an admin panel and QR codes. React, Vite, Supabase.
